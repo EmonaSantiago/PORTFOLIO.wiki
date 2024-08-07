@@ -30,4 +30,19 @@ Maak een eigen portfolio website op basis van een framework en de github API.
 3. Ontwerp fase
 - Divergeren
 - Convergeren
-
+- Activity Diagram
+- Wire flow
+- Flow Chart
+- Responsive design
+- Morphological chart
+- Atomic designs: Atoms, Molecules, Organisms, Templates
+- Breakdown schets
+4. Bouw fase
+- Mobile first
+- Component Library
+- Component buildingblock
+- Progressive enhanced
+- Toegankelijkheid
+- Responsive
+- Performance
+- 
