@@ -24,6 +24,14 @@ Ik heb de principes van progressive enhancement toegepast door de JavaScript-fun
 
 <img width="1431" alt="Schermafbeelding 2024-08-25 om 15 09 25" src="https://github.com/user-attachments/assets/75379b15-5c32-461c-b598-9656ffcee011">
 
+### Browser tests 
+Safari & Chrome 
+
+<img width="440" alt="Schermafbeelding 2024-08-25 om 17 13 41" src="https://github.com/user-attachments/assets/4d7d3e5f-ab29-48f5-b22a-8a4c741b0abc">
+<img width="440" alt="Schermafbeelding 2024-08-25 om 17 13 36" src="https://github.com/user-attachments/assets/c1cc5832-381a-491e-ba6c-c5c813b3c685">
+
+
+
 ### Code test runs
 
 Run data uit Prismic
