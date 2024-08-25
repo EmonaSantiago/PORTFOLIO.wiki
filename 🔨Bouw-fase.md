@@ -1,9 +1,67 @@
 ### Bouw fase
+
 Navigeer door de bouw fase heen
 - [Start Svelte project]()
 - [Github API]()
 - [Prismic]()
 - [Gebruikte bronnen]()
+
+## De Github API
+
+Hieronder vind je de snippet code waarmee het me gelukt is de data van mijn github repos op te halen. In de apiURL vind je mn github api link.  Ook is er een functie te vinden waarin er een filter gebruikt wordt alleen de repos te vertonen die een ster hebben in mijn github. Zo kan ik zelf snel filteren welke ik wil vertonen in de applicatie. 
+
+
+`<script>
+
+  import { onMount } from 'svelte';
+
+
+
+onMount(() => {
+
+			const apiUrl = `https://api.github.com/users/EmonaSantiago/repos?sort=updated&per_page=50`;
+
+	
+	fetch(apiUrl)
+		.then((response) => response.json())
+		.then((repos) => {
+			repos = repos.map((repo) => {
+				return {
+					...repo,
+					name: repo.name.replace(/-/g, ' ') 
+				};
+			});
+
+			repos = repos.filter((repo) => repo.stargazers_count > 0);
+
+			repos.sort((a, b) => b.stargazers_count - a.stargazers_count);
+
+			const container = document.getElementById('repos-container');
+			repos.forEach((repo) => {
+				const repository = document.createElement('section');
+				repository.className = 'repository';
+				repository.innerHTML = `
+				
+				
+					<h3 href="${repo.html_url}" target="_blank" class="repo-name">${repo.name}</h3>
+					
+					<section class="repo-bio">
+						<p>${repo.description || 'No description available.'} </p>
+					</section>
+
+					<section class="repo-button">
+						<a href="${repo.homepage}" target="_blank" class="live-button"> ${"PROJECT BEKIJKEN" || 'no link available'} </a>
+					</section>
+				
+
+				
+				`;
+				container.appendChild(repository);
+			});
+		})
+		.catch((error) => console.error('Error fetching repos:', error));
+});
+`
 
 ## Svelte project
 npm create svelte@latest my-app
