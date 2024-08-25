@@ -1,4 +1,12 @@
 ## Test runs
+Navigeer door de testen heen
+- [Lighthouse Test](https://github.com/EmonaSantiago/PORTFOLIO/wiki/%F0%9F%94%8D-Test-fase#lighthouse-test)
+- [Kleuren contrast Test](https://github.com/EmonaSantiago/PORTFOLIO/wiki/%F0%9F%94%8D-Test-fase#kleuren-contrast-test)
+- [Responsive](https://github.com/EmonaSantiago/PORTFOLIO/wiki/%F0%9F%94%8D-Test-fase#responsive)
+- [Progressive enhancement](https://github.com/EmonaSantiago/PORTFOLIO/wiki/%F0%9F%94%8D-Test-fase#progressive-enhancement)
+- [Browser Test](https://github.com/EmonaSantiago/PORTFOLIO/wiki/%F0%9F%94%8D-Test-fase#browser-tests)
+- [Code resultaten testen](https://github.com/EmonaSantiago/PORTFOLIO/wiki/%F0%9F%94%8D-Test-fase#code-test-runs)
+
 
 ### Lighthouse test
 Door een Lighthouse-test op mijn applicatie uit te voeren, heb ik een score gekregen voor de performance. De resultaten waren al redelijk goed, maar er is ruimte voor verbetering. Met name de toegankelijkheid kan nog beter worden. Ik ga aan de slag met de tips die Lighthouse heeft gegeven om de toegankelijkheid te verbeteren en de algehele score te verhogen.
