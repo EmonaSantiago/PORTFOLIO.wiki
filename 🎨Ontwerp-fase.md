@@ -20,5 +20,9 @@ Ik heb nagedacht over mijn favoriete kleuren en de stijl die ik wil bereiken. Ik
 <img width="126" alt="Schermafbeelding 2024-08-25 om 12 04 33" src="https://github.com/user-attachments/assets/908e71ea-7df3-4e2d-8796-19a330904843">
 <img width="184" alt="Schermafbeelding 2024-08-25 om 12 53 23" src="https://github.com/user-attachments/assets/a411594b-b243-4f46-93a5-088706aab33b">
 
+## Responsive design
+<img width="515" alt="Schermafbeelding 2024-08-25 om 12 19 33" src="https://github.com/user-attachments/assets/a408d21f-9a15-4169-8572-b0f347acb7aa">
+<img width="870" alt="Schermafbeelding 2024-08-25 om 12 13 49" src="https://github.com/user-attachments/assets/ed6aa49c-1a27-434c-a6a8-2ed8cb4ea186">
+
 
 
