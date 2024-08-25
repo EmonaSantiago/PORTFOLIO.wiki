@@ -18,7 +18,7 @@ npm run dev
 Ik heb eerder gewerkt met Sveltekit. SvelteKit is een modern web framework dat populair wordt vanwege zijn efficiëntie en ontwikkelaarsvriendelijke aanpak.
 
 ## Github API
-### Bronnen
+**Handige bron:**
 https://www.11ty.dev/docs/quicktips/eliminate-js/
 
 <img width="440" alt="Schermafbeelding 2024-08-22 om 13 07 02" src="https://github.com/user-attachments/assets/5eeb4fd3-d45a-468d-bcaf-c7173320d4e9">
