@@ -9,3 +9,16 @@ Ik ben begonnen met de Must Haves en heb eerst een brainstormsessie gehouden. He
 <img width="180" alt="Schermafbeelding 2024-08-12 om 12 53 03" src="https://github.com/user-attachments/assets/9e3c99f8-10b8-47ee-a525-5d74bd874104">
 
 Ik heb nagedacht over mijn favoriete kleuren en de stijl die ik wil bereiken. Ik heb gekozen voor eenvoudige kleuren met een goed contrast. Daarnaast heb ik ook de juiste fonts, vaste hoeken, en andere huisstijl elementen bepaald.
+
+## Breakdown schetsen
+
+<img width="111" alt="Schermafbeelding 2024-08-25 om 12 05 07" src="https://github.com/user-attachments/assets/535b3005-745a-4848-89b5-96f752cd5f65">
+<img width="164" alt="Schermafbeelding 2024-08-25 om 12 04 56" src="https://github.com/user-attachments/assets/e0156397-fe22-4008-9e98-50aabb66e8f2">
+
+<img width="114" alt="Schermafbeelding 2024-08-25 om 12 04 46" src="https://github.com/user-attachments/assets/0829c79e-6df4-48a9-97e9-48c40f957b97">
+<img width="178" alt="Schermafbeelding 2024-08-25 om 12 04 22" src="https://github.com/user-attachments/assets/e52a4e3f-0fa5-4457-90bc-964cc2170059">
+<img width="126" alt="Schermafbeelding 2024-08-25 om 12 04 33" src="https://github.com/user-attachments/assets/908e71ea-7df3-4e2d-8796-19a330904843">
+<img width="184" alt="Schermafbeelding 2024-08-25 om 12 53 23" src="https://github.com/user-attachments/assets/a411594b-b243-4f46-93a5-088706aab33b">
+
+
+
