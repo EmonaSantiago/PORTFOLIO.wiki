@@ -37,7 +37,8 @@ De applicatie bestaat uit verschillende pagina's, dus om een goed overzicht te k
 ## Activity Diagram (UML diagram) & Flow chart
 Een activity diagram is een soort tekening die laat zien hoe verschillende stappen en processen in een systeem met elkaar verbonden zijn. Het helpt om te begrijpen hoe dingen verlopen en hoe ze aan elkaar gekoppeld zijn.
 In mijn project heb ik zo’n diagram gemaakt om de stappen en acties van de applicatie te tonen. Daarnaast heb ik een flowchart toegevoegd die de beslissingen en acties overzichtelijk weergeeft. Samen zorgen deze diagrammen ervoor dat de werking van de applicatie duidelijk wordt.
-
+Hieronder neem je een kijkje in de Prismic API stukje en de route van het project
 
 <img width="391" alt="Schermafbeelding 2024-08-25 om 13 56 22" src="https://github.com/user-attachments/assets/db21f153-2902-4ac2-9e64-a17b7207a596">
 <img width="323" alt="Schermafbeelding 2024-08-25 om 14 07 09" src="https://github.com/user-attachments/assets/a9e9e624-0a03-4c96-ad57-f50e6cd81433">
+
