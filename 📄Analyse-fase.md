@@ -1,5 +1,11 @@
 ## PORTFOLIO PROJECT ANALYSE
 - Endterm assessment reparatie 
+### Navigeer door de analyse process pagina
+- [De opdracht](https://github.com/EmonaSantiago/PORTFOLIO/wiki/%F0%9F%93%84Analyse-fase#de-opdracht)
+- [MoSCoW](https://github.com/EmonaSantiago/PORTFOLIO/wiki/%F0%9F%93%84Analyse-fase#moscow)
+- [Plan van aanpak](https://github.com/EmonaSantiago/PORTFOLIO/wiki/%F0%9F%93%84Analyse-fase#plan-van-aanpak)
+- [Criteria's](https://github.com/EmonaSantiago/PORTFOLIO/wiki/%F0%9F%93%84Analyse-fase#criteria-focus)
+
 
 ### De opdracht
 Maak een eigen portfolio website op basis van een framework en de github API.
@@ -11,8 +17,6 @@ Mijn portfolio website zal de focus leggen op de GitHub API. Ik wil een eenvoudi
 **Het hoofddoel**
 Het hoofddoel van mijn portfolio website is om projecten van mijn GitHub te presenteren. Hiervoor maak ik gebruik van het SvelteKit-framework en Prismic als CMS.
 
-
-## Plan van aanpak
 ## MoSCow
 **Must-haves**  
 - GitHub API-integratie  
@@ -32,6 +36,7 @@ Het hoofddoel van mijn portfolio website is om projecten van mijn GitHub te pres
 - Creatieve pagina  
 - Meer informatie pagina
 
+## Plan van aanpak
 1. **Start project**
 - Github project starten: Projectboard, Issues inschieten (Taken), Taken aanmaken en labels toevoegen, Wiki starten, Read me updaten. 
 - Georganiseerd werken: Notion documentatie. 
