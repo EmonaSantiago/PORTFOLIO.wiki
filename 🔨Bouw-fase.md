@@ -1,4 +1,9 @@
 ### Bouw fase
+Navigeer door de bouw fase heen
+- [Start Svelte project]()
+- [Github API]()
+- [Prismic]()
+- [Gebruikte bronnen]()
 
 ## Svelte project
 npm create svelte@latest my-app
