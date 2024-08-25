@@ -24,11 +24,11 @@ Ik heb nagedacht over mijn favoriete kleuren en de stijl die ik wil bereiken. Ik
 <img width="515" alt="Schermafbeelding 2024-08-25 om 12 19 33" src="https://github.com/user-attachments/assets/a408d21f-9a15-4169-8572-b0f347acb7aa">
 <img width="870" alt="Schermafbeelding 2024-08-25 om 12 13 49" src="https://github.com/user-attachments/assets/ed6aa49c-1a27-434c-a6a8-2ed8cb4ea186">
 
-<img width="232" alt="Schermafbeelding 2024-08-25 om 13 09 55" src="https://github.com/user-attachments/assets/bb11805e-42f2-4a2e-a7c5-e9754d0301f9">
-<img width="1280" alt="Schermafbeelding 2024-08-25 om 12 51 46" src="https://github.com/user-attachments/assets/67ced714-b702-487c-b11a-da0df88b753b">
+<img width="332" alt="Schermafbeelding 2024-08-25 om 13 09 55" src="https://github.com/user-attachments/assets/bb11805e-42f2-4a2e-a7c5-e9754d0301f9">
+<img width="380" alt="Schermafbeelding 2024-08-25 om 12 51 46" src="https://github.com/user-attachments/assets/67ced714-b702-487c-b11a-da0df88b753b">
 
 
 
 ## Activity Diagram (UML diagram) & Flow chart
-<img width="291" alt="Schermafbeelding 2024-08-25 om 13 56 22" src="https://github.com/user-attachments/assets/db21f153-2902-4ac2-9e64-a17b7207a596">
-<img width="223" alt="Schermafbeelding 2024-08-25 om 14 07 09" src="https://github.com/user-attachments/assets/a9e9e624-0a03-4c96-ad57-f50e6cd81433">
+<img width="391" alt="Schermafbeelding 2024-08-25 om 13 56 22" src="https://github.com/user-attachments/assets/db21f153-2902-4ac2-9e64-a17b7207a596">
+<img width="323" alt="Schermafbeelding 2024-08-25 om 14 07 09" src="https://github.com/user-attachments/assets/a9e9e624-0a03-4c96-ad57-f50e6cd81433">
