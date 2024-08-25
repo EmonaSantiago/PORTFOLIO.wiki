@@ -23,7 +23,7 @@ Performance
 
 ### Code test runs
 <img width="440" alt="Schermafbeelding 2024-08-20 om 13 23 13" src="https://github.com/user-attachments/assets/58f9edd2-844e-417c-824b-fc568196580f">
-<img width="440" alt="Schermafbeelding 2024-08-20 om 13 23 13" src="https://github.com/user-attachments/assets/58f9edd2-844e-417c-824b-fc568196580f">
-![Schermafbeelding 2024-08-22 om 17 07 10 (2)](https://github.com/user-attachments/assets/9b8c20bc-84e0-4809-89f2-a72492eb8bff)
-![Schermafbeelding 2024-08-22 om 17 51 58 (2)](https://github.com/user-attachments/assets/e42bb105-ac43-4d58-b042-40df4f368ded)
-<img width="1440" alt="Schermafbeelding 2024-08-23 om 13 33 11" src="https://github.com/user-attachments/assets/679cc000-4c29-4a20-b7b3-da41106f4380">
+<img width="440" alt="Schermafbeelding 2024-08-23 om 13 33 11" src="https://github.com/user-attachments/assets/679cc000-4c29-4a20-b7b3-da41106f4380">
+<img width="459" alt="Schermafbeelding 2024-08-25 om 15 24 59" src="https://github.com/user-attachments/assets/611b12ca-6962-486e-b621-87399526b650">
+<img width="447" alt="Schermafbeelding 2024-08-25 om 15 25 13" src="https://github.com/user-attachments/assets/052bbe58-d4fa-42d5-b354-3f309f354deb">
+
