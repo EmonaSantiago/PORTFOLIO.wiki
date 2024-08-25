@@ -13,5 +13,6 @@ Performance
 ### Responsive
 
 
+
 ### Progressive enhancement
 <img width="1431" alt="Schermafbeelding 2024-08-25 om 15 09 25" src="https://github.com/user-attachments/assets/75379b15-5c32-461c-b598-9656ffcee011">
