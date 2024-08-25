@@ -12,6 +12,10 @@ Performance
 
 ### Responsive
 
+<img width="489" alt="Schermafbeelding 2024-08-25 om 15 08 45" src="file:///Users/emonasantiago/Desktop/responsive/Schermafbeelding%202024-08-25%20om%2015.11.17.png">
+<img width="489" alt="Schermafbeelding 2024-08-25 om 15 08 45" src="file:///Users/emonasantiago/Desktop/responsive/Schermafbeelding%202024-08-25%20om%2015.11.30.png">
+<img width="489" alt="Schermafbeelding 2024-08-25 om 15 08 45" src="file:///Users/emonasantiago/Desktop/responsive/Schermafbeelding%202024-08-25%20om%2015.11.53.png">
+
 
 
 ### Progressive enhancement
